@@ -1,8 +1,17 @@
 {
-  "fecha_generacion": "2026-11-27T06:38:04.528Z",
+  "fecha_generacion": "2026-11-28T16:27:17.436Z",
   "semana_numero": 49,
-  "total_partidos": 1,
+  "total_partidos": 2,
   "partidos": [
+    {
+      "fecha": "2026/12/03",
+      "hora": "11:00",
+      "zkia": "1",
+      "fronton": "Lekunberri - Jaian Jai",
+      "etxekoa": "LARRAUN (M. Laso)",
+      "kanpokoak": "LEITZA (J. Baleztena)",
+      "lehiaketa": "MANO INDIVIDUAL 4 1/2 NKJ - ESKUZ BANAKA 4 ½ GAZTE Guillermo Mazo Hirugarren eta laugarren postua"
+    },
     {
       "fecha": "2026/12/06",
       "hora": "- !Horario provisional",
