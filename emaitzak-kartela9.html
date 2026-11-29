@@ -655,30 +655,120 @@ function estado(p){
     return b>a?"win":"lose";
 }
 
+
+/* ================= ORDENACIÓN DE RESULTADOS ================= */
+
+// Orden de categorías: de mayor a menor edad
+const ORDEN_CATEGORIAS = [
+  "SEIN",
+  "GAZTE",
+  "KADETE",
+  "HAUR",
+  "KIMU"
+];
+
+// Obtener el lunes de la semana correspondiente
+function inicioSemana(fecha){
+
+  const f = new Date(fecha + "T00:00:00");
+
+  const dia = f.getDay();
+  const diferencia = dia === 0 ? 6 : dia - 1;
+
+  f.setDate(f.getDate() - diferencia);
+  f.setHours(0,0,0,0);
+
+  return f.getTime();
+}
+
+// Identificar la categoría del partido
+function obtenerOrdenCategoria(p){
+
+  const texto = (
+    (p.lehiaketa || "") + " " +
+    (p.modalidad || "")
+  ).toUpperCase();
+
+  for(let i = 0; i < ORDEN_CATEGORIAS.length; i++){
+
+    const categoria = ORDEN_CATEGORIAS[i];
+
+    const regex = new RegExp(
+      "\\b" + categoria + "\\b"
+    );
+
+    if(regex.test(texto)){
+      return i;
+    }
+  }
+
+  // Categorías no identificadas: al final
+  return 99;
+}
+
+// Identificar descansos
+function esDescanso(p){
+
+  const texto = (
+    (p.modalidad || "") + " " +
+    (p.etxekoa || "") + " " +
+    (p.kanpokoak || "")
+  ).toLowerCase();
+
+  return texto.includes("atseden") ||
+         texto.includes("atsedena") ||
+         texto.includes("descanso");
+}
+
+// ORDENACIÓN PRINCIPAL
 function ordenar(lista){
+
+  const hoy = new Date();
+
+  const semanaActual = inicioSemana(
+    hoy.getFullYear() + "-" +
+    String(hoy.getMonth()+1).padStart(2,"0") + "-" +
+    String(hoy.getDate()).padStart(2,"0")
+  );
+
+  const semanaPasada = semanaActual - 7 * 24 * 60 * 60 * 1000;
 
   return lista.sort((a,b)=>{
 
-    const esDescanso = p => {
-
-      const texto = (
-        (p.modalidad || "") + " " +
-        (p.etxekoa || "") + " " +
-        (p.kanpokoak || "")
-      ).toLowerCase();
-
-      return texto.includes("atseden") ||
-             texto.includes("atsedena") ||
-             texto.includes("descanso");
-    };
-
+    // 1. Descansos al final
     if(esDescanso(a) && !esDescanso(b)) return 1;
     if(!esDescanso(a) && esDescanso(b)) return -1;
 
-    const fa=new Date(a.fecha+"T"+(a.hora||"00:00"));
-    const fb=new Date(b.fecha+"T"+(b.hora||"00:00"));
+    // 2. Semana actual antes que semana pasada
+    const semanaA = inicioSemana(a.fecha);
+    const semanaB = inicioSemana(b.fecha);
 
-    return fa-fb;
+    const ordenSemanaA = semanaA === semanaActual ? 0 : 1;
+    const ordenSemanaB = semanaB === semanaActual ? 0 : 1;
+
+    if(ordenSemanaA !== ordenSemanaB){
+      return ordenSemanaA - ordenSemanaB;
+    }
+
+    // 3. Categoría: de mayor a menor edad
+    const categoriaA = obtenerOrdenCategoria(a);
+    const categoriaB = obtenerOrdenCategoria(b);
+
+    if(categoriaA !== categoriaB){
+      return categoriaA - categoriaB;
+    }
+
+    // 4. Fecha: los partidos más antiguos primero
+    const fechaA = new Date(
+      a.fecha + "T" + (a.hora || "00:00")
+    );
+
+    const fechaB = new Date(
+      b.fecha + "T" + (b.hora || "00:00")
+    );
+
+    return fechaA - fechaB;
+
   });
 
 }
