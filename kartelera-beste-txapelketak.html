@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BESTE TXAPELKETAK · LARRAUN PILOTA</title>
+<meta name="description" content="Larraun Pilota Elkarteko beste txapelketetako partiden kartelera.">
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#10283f;--blue:#17618a;--red:#c94c43;--cream:#f4f0e7;
+  --paper:#fffdf8;--ink:#172b3b;--muted:#71808a;--gold:#d8aa4b;
+  --green:#27734f;--line:#dce2e2;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#d9e0df;color:var(--ink);font-family:"DM Sans",Arial,sans-serif}
+.topbar{height:9px;background:linear-gradient(90deg,var(--red) 0 33.3%,var(--cream) 33.3% 66.6%,var(--green) 66.6%)}
+.page{width:min(1120px,100%);margin:28px auto;background:var(--paper);box-shadow:0 18px 55px #18364a24;overflow:hidden}
+.hero{position:relative;min-height:210px;padding:28px 34px 26px;background:
+ linear-gradient(115deg,rgba(10,31,49,.97),rgba(17,63,88,.93)),
+ repeating-linear-gradient(135deg,transparent 0 16px,#ffffff08 16px 18px);color:white;display:flex;align-items:center;gap:24px}
+.hero:after{content:"";position:absolute;right:8%;top:-85px;width:280px;height:280px;border:2px solid #ffffff16;border-radius:50%;box-shadow:0 0 0 22px #ffffff08,0 0 0 46px #ffffff06}
+.crest{width:102px;height:102px;object-fit:contain;filter:drop-shadow(0 5px 8px #0007);z-index:1}
+.hero-copy{z-index:1}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#e5bd69;font-weight:800}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(38px,6vw,66px);line-height:.92;letter-spacing:1px;text-transform:uppercase;margin:8px 0}
+.hero p{margin:10px 0 0;color:#d4e0e6;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.hero-mark{margin-left:auto;z-index:1;text-align:center;border:1px solid #ffffff55;padding:13px 17px;transform:rotate(3deg);font-family:"Barlow Condensed";font-size:20px;font-weight:800;letter-spacing:2px;color:#f1cf82}
+.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:16px 24px;background:#eef1ed;border-bottom:1px solid var(--line)}
+.toolbar input,.toolbar select{font:inherit;border:1px solid #cbd4d3;background:white;border-radius:7px;padding:10px 12px;color:var(--ink);min-height:40px}
+.toolbar input{flex:1;min-width:190px}
+.btn{border:0;border-radius:7px;padding:11px 15px;background:var(--navy);color:white;font-weight:800;cursor:pointer}
+.btn:hover{background:var(--blue)}
+.summary{display:flex;justify-content:space-between;align-items:center;padding:17px 26px 4px;gap:12px;flex-wrap:wrap}
+.summary strong{font-family:"Barlow Condensed";font-size:24px;text-transform:uppercase;letter-spacing:1px}
+.counter{font-size:12px;font-weight:800;color:var(--green);background:#e5f0e9;border-radius:30px;padding:7px 12px}
+#matches{padding:10px 24px 28px}
+.day{margin-top:22px}
+.day-head{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding:0 0 8px;border-bottom:2px solid var(--navy)}
+.day-date{font-family:"Barlow Condensed";font-size:25px;font-weight:800;text-transform:uppercase;color:var(--navy)}
+.day-count{font-size:10px;letter-spacing:1.4px;font-weight:800;color:var(--muted);text-transform:uppercase}
+.match{position:relative;background:white;border:1px solid #dfe5e3;border-radius:10px;margin:0 0 13px;overflow:hidden;box-shadow:0 4px 12px #16364a0b}
+.match:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--blue)}
+.match[data-home="true"]:before{background:var(--red)}
+.match-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 15px 8px 19px;background:#f5f6f2;border-bottom:1px solid #e8ece8}
+.meta{font-size:11px;font-weight:800;color:#52636d;letter-spacing:.5px;text-transform:uppercase}
+.meta strong{color:var(--navy)}
+.pill{font-size:9px;font-weight:900;letter-spacing:1px;text-transform:uppercase;border-radius:4px;padding:4px 7px;background:#e6edf0;color:#31546a}
+.pill.final{background:#f8edcf;color:#805b13}
+.teams{display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr);align-items:center;gap:12px;padding:17px 18px}
+.team{min-width:0}
+.team:last-child{text-align:right}
+.club{font-family:"Barlow Condensed";font-size:clamp(20px,3vw,27px);font-weight:800;line-height:1.05;text-transform:uppercase;overflow-wrap:anywhere;color:var(--navy)}
+.team:last-child .club{color:#a63d38}
+.players{font-size:11px;color:#687780;margin-top:5px;line-height:1.35;overflow-wrap:anywhere}
+.vs{font-family:"Barlow Condensed";font-size:18px;font-weight:900;color:#b1b9b8;text-align:center;letter-spacing:1px}
+.match-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 16px 10px 19px;border-top:1px solid #edf0ed;color:#6b7b82;font-size:11px}
+.fronton{font-weight:800;color:#37596c}
+.status{font-weight:900;letter-spacing:.8px;color:#b44840}
+.empty,.error{margin:25px 0;padding:35px 20px;text-align:center;border:1px dashed #b9c5c2;border-radius:10px;color:#66767c}
+.empty b,.error b{display:block;font-family:"Barlow Condensed";font-size:27px;color:var(--navy);margin-bottom:6px}
+footer{background:var(--navy);color:#d8e2e4;padding:23px 24px;text-align:center}
+footer .sponsors-title{font-family:"Barlow Condensed";font-size:20px;font-weight:800;letter-spacing:3px;color:#e7c16f;margin-bottom:14px}
+.sponsors{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+.sponsors img{width:65px;height:36px;object-fit:contain;filter:grayscale(1) brightness(0) invert(1);opacity:.75}
+.footer-note{font-size:10px;letter-spacing:1px;margin-top:17px;color:#aabdc4}
+@media(max-width:650px){
+ .page{margin:0;width:100%}.hero{padding:23px 18px;min-height:160px;gap:14px}.crest{width:70px;height:70px}.hero-mark{display:none}
+ .eyebrow{font-size:9px;letter-spacing:2px}h1{font-size:42px}.hero p{font-size:10px}
+ .toolbar{padding:12px}.toolbar input{flex-basis:100%}#matches{padding:8px 12px 22px}
+ .summary{padding:15px 14px 4px}.teams{grid-template-columns:minmax(0,1fr) 35px minmax(0,1fr);gap:5px;padding:15px 10px}
+ .club{font-size:20px}.players{font-size:10px}.vs{font-size:14px}.match-top{padding-left:14px}.match-foot{padding-left:14px}
+}
+@media print{
+ body{background:white}.page{width:100%;margin:0;box-shadow:none}.toolbar,.no-print{display:none!important}
+ .match{break-inside:avoid;box-shadow:none}.day{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<div class="page" id="poster">
+<header class="hero">
+  <img class="crest" src="images/logo-larraun.png" alt="Larraun Pilota" onerror="this.style.visibility='hidden'">
+  <div class="hero-copy">
+    <div class="eyebrow">LARRAUN PILOTA ELKARTEA · LEKUNBERRI</div>
+    <h1>Beste<br>Txapelketak</h1>
+    <p>Partiden kartelera · Beste lehiaketak</p>
+  </div>
+  <div class="hero-mark">⚾<br>JOKOAN!</div>
+</header>
+
+<div class="toolbar no-print">
+  <input id="search" type="search" placeholder="Bilatu taldea, herria edo txapelketa…">
+  <select id="venue"><option value="">Frontoi guztiak</option></select>
+  <button class="btn" id="export">JPG GORDE</button>
+  <button class="btn" onclick="window.print()">INPRIMATU</button>
+</div>
+
+<div class="summary">
+  <strong>⚾ Partidak / Partiduak</strong>
+  <span class="counter" id="counter">KARGATZEN…</span>
+</div>
+<main id="matches"><div class="empty"><b>PARTIDAK KARGATZEN</b>Itxaron mesedez…</div></main>
+
+<footer>
+  <div class="sponsors-title">BABESLEAK · LARRAUN PILOTA</div>
+  <div class="sponsors">
+    <img src="images/patrocinio/aliprox.jpg" alt="Aliprox">
+    <img src="images/patrocinio/arbeondo.jpg" alt="Arbeondo">
+    <img src="images/patrocinio/asadorepeleta.jpg" alt="Asador Epeleta">
+    <img src="images/patrocinio/barainhoa.jpg" alt="Barainhoa">
+    <img src="images/patrocinio/kotxera.jpg" alt="Kotxera">
+    <img src="images/patrocinio/lacturale.jpg" alt="Lacturale">
+    <img src="images/patrocinio/maskarada.jpg" alt="Maskarada">
+    <img src="images/patrocinio/urzubi.jpg" alt="Urzubi">
+    <img src="images/patrocinio/tallereslarraun.jpg" alt="Talleres Larraun">
+  </div>
+  <div class="footer-note">LARRAUN PILOTA ELKARTEA · HARRO JOKATU · ELKARREKIN AURRERA</div>
+</footer>
+</div>
+
+<script>
+const JSON_URL = "data/partidos-no-oficiales.json";
+let allMatches = [];
+
+function safe(v){return String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function normalizeDate(raw){
+  if(!raw) return null;
+  const s=String(raw).trim().replaceAll("-","/");
+  const p=s.split("/");
+  if(p.length!==3) return null;
+  let y,m,d;
+  if(p[0].length===4){[y,m,d]=p.map(Number)}else{[d,m,y]=p.map(Number)}
+  if(!y||!m||!d)return null;
+  const dt=new Date(y,m-1,d);
+  if(dt.getFullYear()!==y||dt.getMonth()!==m-1||dt.getDate()!==d)return null;
+  return dt;
+}
+function dateKey(raw){
+  const d=normalizeDate(raw);
+  return d ? `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}` : "9999-99-99";
+}
+function dateLabel(raw){
+  const d=normalizeDate(raw);
+  if(!d)return safe(raw||"DATA EZEZAGUNA");
+  return new Intl.DateTimeFormat("eu-ES",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(d);
+}
+function teamParts(raw){
+  const value=String(raw||"").trim();
+  const match=value.match(/^([^()]+)\s*(\(.*)$/);
+  return match ? {club:match[1].trim(),players:match[2]} : {club:value,players:""};
+}
+function isRest(p){
+  const s=((p.etxekoa||"")+" "+(p.kanpokoak||"")+" "+(p.modalidad||"")).toLowerCase();
+  return s.includes("atseden")||s.includes("descanso");
+}
+function isSuspended(p){return String(p.zkia||"").trim().toUpperCase()==="SUSP";}
+function isLarraun(p){return String(p.etxekoa||"").toUpperCase().includes("LARRAUN");}
+function sortMatches(list){
+  return [...list].sort((a,b)=>{
+    const k=dateKey(a.fecha).localeCompare(dateKey(b.fecha));
+    if(k)return k;
+    return String(a.hora||"").localeCompare(String(b.hora||"")) ||
+      String(a.fronton||"").localeCompare(String(b.fronton||""));
+  });
+}
+function render(){
+  const q=document.getElementById("search").value.trim().toLocaleLowerCase();
+  const venue=document.getElementById("venue").value;
+  const filtered=sortMatches(allMatches.filter(p=>{
+    const hay=[p.etxekoa,p.kanpokoak,p.fronton,p.lehiaketa,p.modalidad,p.categoria,p.fecha].join(" ").toLocaleLowerCase();
+    return !isRest(p) && (!q||hay.includes(q)) && (!venue||p.fronton===venue);
+  }));
+  document.getElementById("counter").textContent=`${filtered.length} PARTIDU`;
+  const root=document.getElementById("matches");
+  if(!filtered.length){
+    root.innerHTML='<div class="empty"><b>EZ DA PARTIDURIK AURKITU</b>Ez dago bat datorren partidarik JSON fitxategian.</div>';
+    return;
+  }
+  const days=new Map();
+  filtered.forEach(p=>{const key=p.fecha||"Data ezezaguna";if(!days.has(key))days.set(key,[]);days.get(key).push(p)});
+  root.innerHTML="";
+  for(const [day,items] of days){
+    const section=document.createElement("section");section.className="day";
+    section.innerHTML=`<div class="day-head"><div class="day-date">${dateLabel(day)}</div><div class="day-count">${items.length} PARTIDU</div></div>`;
+    items.forEach(p=>{
+      const a=teamParts(p.etxekoa),b=teamParts(p.kanpokoak);
+      const final=(String(p.lehiaketa||"")+" "+String(p.modalidad||"")).toUpperCase().includes("FINALA");
+      const suspended=isSuspended(p);
+      const card=document.createElement("article");
+      card.className="match";card.dataset.home=isLarraun(p)?"true":"false";
+      card.innerHTML=`
+       <div class="match-top">
+        <span class="meta"><strong>${safe(p.hora||"ORDUA ZEHAZTEKE")}</strong></span>
+        <span class="meta">· ${safe(p.fronton||"FRONTOIA ZEHAZTEKE")}</span>
+        ${p.lehiaketa?`<span class="pill ${final?"final":""}">${safe(p.lehiaketa)}</span>`:""}
+        ${final?'<span class="pill final">FINALA</span>':""}
+       </div>
+       <div class="teams">
+        <div class="team"><div class="club">${safe(a.club||"—")}</div>${a.players?`<div class="players">${safe(a.players)}</div>`:""}</div>
+        <div class="vs">VS</div>
+        <div class="team"><div class="club">${safe(b.club||"—")}</div>${b.players?`<div class="players">${safe(b.players)}</div>`:""}</div>
+       </div>
+       <div class="match-foot">
+        <span class="fronton">⌖ ${safe(p.fronton||"")}</span>
+        <span class="status">${suspended?"SUSPENDITUTA":(p.zkia&&String(p.zkia).includes("!")?"ORDUTEGI PROVISIONALA":"")}</span>
+       </div>`;
+      section.appendChild(card);
+    });
+    root.appendChild(section);
+  }
+}
+async function load(){
+  try{
+    const response=await fetch(JSON_URL,{cache:"no-store"});
+    if(!response.ok)throw new Error(`HTTP ${response.status} · ${JSON_URL}`);
+    const data=await response.json();
+    if(!Array.isArray(data))throw new Error("El JSON no contiene una lista de partidos.");
+    allMatches=data;
+    const venues=[...new Set(data.map(p=>p.fronton).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"eu"));
+    const select=document.getElementById("venue");
+    venues.forEach(v=>{const op=document.createElement("option");op.value=v;op.textContent=v;select.appendChild(op)});
+    render();
+  }catch(err){
+    document.getElementById("counter").textContent="KARGA ERROREA";
+    document.getElementById("matches").innerHTML=`<div class="error"><b>EZIN IZAN DA KARTELERA KARGATU</b>${safe(err.message)}<br><br>Egiaztatu data/partidos-no-oficiales.json fitxategia dagoela.</div>`;
+  }
+}
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("venue").addEventListener("change",render);
+document.getElementById("export").addEventListener("click",async()=>{
+  const btn=document.getElementById("export");btn.disabled=true;btn.textContent="PRESTATZEN…";
+  try{
+    await document.fonts.ready;
+    const canvas=await html2canvas(document.getElementById("poster"),{scale:2,backgroundColor:"#fffdf8",useCORS:true});
+    const a=document.createElement("a");a.download="larraun-beste-txapelketak.jpg";a.href=canvas.toDataURL("image/jpeg",.94);a.click();
+  }catch(e){alert("Ezin izan da JPG sortu: "+e.message)}
+  btn.disabled=false;btn.textContent="JPG GORDE";
+});
+load();
+</script>
+</body>
+</html>
