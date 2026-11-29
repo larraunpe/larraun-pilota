@@ -53,9 +53,9 @@ h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(38px,6vw,66px);line
 .teams{display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr);align-items:center;gap:12px;padding:17px 18px}
 .team{min-width:0}
 .team:last-child{text-align:right}
-.club{font-family:"Barlow Condensed";font-size:clamp(20px,3vw,27px);font-weight:800;line-height:1.05;text-transform:uppercase;overflow-wrap:anywhere;color:var(--navy)}
+.club{font-family:"Barlow Condensed";font-size:clamp(21px,3vw,27px);font-weight:800;line-height:1.05;text-transform:uppercase;overflow-wrap:anywhere;color:var(--navy)}
 .team:last-child .club{color:#a63d38}
-.players{font-size:11px;color:#687780;margin-top:5px;line-height:1.35;overflow-wrap:anywhere}
+.players{font-family:"Barlow Condensed",sans-serif;font-size:19px;font-weight:800;color:#263f50;margin-top:7px;line-height:1.15;letter-spacing:.25px;overflow-wrap:anywhere}
 .vs{font-family:"Barlow Condensed";font-size:18px;font-weight:900;color:#b1b9b8;text-align:center;letter-spacing:1px}
 .match-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 16px 10px 19px;border-top:1px solid #edf0ed;color:#6b7b82;font-size:11px}
 .fronton{font-weight:800;color:#37596c}
@@ -72,7 +72,7 @@ footer .sponsors-title{font-family:"Barlow Condensed";font-size:20px;font-weight
  .eyebrow{font-size:9px;letter-spacing:2px}h1{font-size:42px}.hero p{font-size:10px}
  .toolbar{padding:12px}.toolbar input{flex-basis:100%}#matches{padding:8px 12px 22px}
  .summary{padding:15px 14px 4px}.teams{grid-template-columns:minmax(0,1fr) 35px minmax(0,1fr);gap:5px;padding:15px 10px}
- .club{font-size:20px}.players{font-size:10px}.vs{font-size:14px}.match-top{padding-left:14px}.match-foot{padding-left:14px}
+ .club{font-size:20px}.players{font-size:17px;line-height:1.12}.vs{font-size:14px}.match-top{padding-left:14px}.match-foot{padding-left:14px}
 }
 @media print{
  body{background:white}.page{width:100%;margin:0;box-shadow:none}.toolbar,.no-print{display:none!important}
@@ -147,7 +147,9 @@ function dateKey(raw){
 function dateLabel(raw){
   const d=normalizeDate(raw);
   if(!d)return safe(raw||"DATA EZEZAGUNA");
-  return new Intl.DateTimeFormat("eu-ES",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(d);
+  const astegunak=["igandea","astelehena","asteartea","asteazkena","osteguna","ostirala","larunbata"];
+  const hilabeteak=["urtarrila","otsaila","martxoa","apirila","maiatza","ekaina","uztaila","abuztua","iraila","urria","azaroa","abendua"];
+  return `${astegunak[d.getDay()]}, ${d.getDate()} ${hilabeteak[d.getMonth()]} ${d.getFullYear()}`;
 }
 function teamParts(raw){
   const value=String(raw||"").trim();
