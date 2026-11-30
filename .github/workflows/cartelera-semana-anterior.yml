@@ -1,0 +1,72 @@
+
+name: Actualizar cartelera - Semana anterior
+
+on:
+  schedule:
+    # Lunes a las 10:00, hora de Navarra.
+    # Se contemplan invierno y verano.
+    - cron: "0 8,9 * * 1"
+  workflow_dispatch:
+
+jobs:
+  update-previous-week:
+    runs-on: ubuntu-latest
+
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+    steps:
+      - name: Comprobar horario de Navarra
+        id: horario
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          DIA_HORA="$(TZ=Europe/Madrid date +'%u-%H')"
+
+          if [ "$DIA_HORA" = "1-10" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.horario.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        if: steps.horario.outputs.run == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Instalar jsdom
+        if: steps.horario.outputs.run == 'true'
+        run: npm install jsdom --no-save
+
+      - name: Ejecutar scraper
+        if: steps.horario.outputs.run == 'true'
+        run: node scripts/scrape-cartelera-semana-anterior.mjs
+
+      - name: Guardar HTML de depuración
+        if: steps.horario.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-semana-anterior
+          path: data/debug-semana-anterior.html
+
+      - name: Commit y push
+        if: steps.horario.outputs.run == 'true'
+        run: |
+          git config user.name "larraun-bot"
+          git config user.email "bot@larraunpilota.eus"
+
+          git add data/cartelera-semana-anterior.json
+
+          git commit -m "Actualiza cartelera semana anterior" || echo "Sin cambios"
+
+          git push
