@@ -192,6 +192,18 @@
     "ofiziala": true
   },
   {
+    "fecha": "2026-12-03",
+    "fronton": "Lekunberri - Jaian Jai",
+    "etxekoa": "LARRAUN (M. Laso) LASO ETXARRI, M.",
+    "kanpokoak": "LEITZA (J. Baleztena) BALEZTENA OTXOTORENA, J.",
+    "tanteoa": "10-18",
+    "sets": [],
+    "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL 4 1/2 NKJ - ESKUZ BANAKA 4 ½ GAZTE Guillermo Mazo Hirugarren eta laugarren postua",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3322&idFaseEliminatoria=21317&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
     "fecha": "2026-11-06",
     "fronton": "Salinas de Pamplona - Mutilendako",
     "etxekoa": "MUTILENDAKO (J. Jauregi) JAUREGI IBARRA, J.",
@@ -1487,6 +1499,20 @@
     "ofiziala": true
   },
   {
+    "fecha": "2026-11-28",
+    "fronton": "Biscarret - Biscarret",
+    "etxekoa": "LARRAUN (M. Galartza) GALARTZA ROTETA, M.",
+    "kanpokoak": "AUÑAMENDI (E. Zabalza) ZABALZA ENCAJE, E.",
+    "tanteoa": "0-2",
+    "sets": [
+      "(12-15) (12-15)"
+    ],
+    "modalidad": "NAFARROAKO KLUBEN TXAPELKETA 30 M FRONTOIA NKT - EMAKUMEZKO PGOMA BANAKA FINALERDIA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3376&idFaseEliminatoria=21304&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
     "fecha": "2026-11-21",
     "fronton": "Biscarret - Biscarret",
     "etxekoa": "OBERENA (N. Asiain) ASIAIN EZQUER, N.",
@@ -1525,24 +1551,28 @@
     "ofiziala": true
   },
   {
-    "fecha": "2026-11-21",
+    "fecha": "2026-11-28",
     "fronton": "Pamplona - Tenis",
-    "etxekoa": "LARRAUN (I. Garaño - L. Legarra) GARAÑO GASTESI, I. LEGARRA IJURKO, L.",
-    "kanpokoak": "OBERENA (A. Echeverria - J. Fernandez) ECHEVERRIA VELAZ, A. FERNANDEZ SESMA, J.",
-    "tanteoa": "3-15",
-    "sets": [],
+    "etxekoa": "OBERENA (A. Echeverria - J. Fernandez) ECHEVERRIA VELAZ, A. FERNANDEZ SESMA, J.",
+    "kanpokoak": "LARRAUN (I. Garaño - L. Legarra) GARAÑO GASTESI, I. LEGARRA IJURKO, L.",
+    "tanteoa": "1-0",
+    "sets": [
+      "(15-14)"
+    ],
     "modalidad": "NKJ - 30M PALETA GOMA FEMENINA NKJ - PGOMA NESKA BINAKA KADETE 2. LIGAXKA",
     "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3381&idFaseEliminatoria=21204&temp=2026",
     "emaitza": "galduta",
     "ofiziala": true
   },
   {
-    "fecha": "2026-11-21",
+    "fecha": "2026-11-28",
     "fronton": "Pamplona - Tenis",
-    "etxekoa": "OBERENA (M. Glaria - I. Urtasun) GLARIA BUENO, M. URTASUN ECHEVERRIA, I.",
-    "kanpokoak": "LARRAUN (I. Garaño - L. Legarra) GARAÑO GASTESI, I. LEGARRA IJURKO, L.",
-    "tanteoa": "15-4",
-    "sets": [],
+    "etxekoa": "LARRAUN (I. Garaño - L. Legarra) GARAÑO GASTESI, I. LEGARRA IJURKO, L.",
+    "kanpokoak": "OBERENA (M. Glaria - I. Urtasun) GLARIA BUENO, M. URTASUN ECHEVERRIA, I.",
+    "tanteoa": "0-1",
+    "sets": [
+      "(9-15)"
+    ],
     "modalidad": "NKJ - 30M PALETA GOMA FEMENINA NKJ - PGOMA NESKA BINAKA KADETE 2. LIGAXKA",
     "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3381&idFaseEliminatoria=21204&temp=2026",
     "emaitza": "galduta",
@@ -1581,6 +1611,20 @@
     "sets": [],
     "modalidad": "NKJ - 30M PALETA GOMA FEMENINA NKJ - PGOMA NESKA BANAKA GAZTE LIGAXKA",
     "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3382&idFaseEliminatoria=21205&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
+    "fecha": "2026-11-28",
+    "fronton": "Biscarret - Biscarret",
+    "etxekoa": "AUÑAMENDI (I. Pedroarena) PEDROARENA GARRALDA, I.",
+    "kanpokoak": "LARRAUN (L. Bengoetxea) BENGOETXEA LARRARTE, L.",
+    "tanteoa": "2-0",
+    "sets": [
+      "(15-5) (15-5)"
+    ],
+    "modalidad": "NKJ - 30M PALETA GOMA FEMENINA NKJ - PGOMA NESKA BANAKA GAZTE FINALERDIA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3382&idFaseEliminatoria=21302&temp=2026",
     "emaitza": "galduta",
     "ofiziala": true
   }
