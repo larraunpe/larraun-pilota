@@ -1,5 +1,5 @@
 {
-  "fecha_generacion": "2026-12-04T07:07:21.857Z",
+  "fecha_generacion": "2026-12-04T14:44:10.072Z",
   "semana_numero": 50,
   "total_partidos": 19,
   "partidos": [
@@ -95,6 +95,15 @@
     },
     {
       "fecha": "2026/12/12",
+      "hora": "17:30 !Horario provisional",
+      "zkia": "2",
+      "fronton": "Villava - Lorenzo Goikoa",
+      "etxekoa": "BETI ONAK (U. Elizalde - I. Mariezkurrena)",
+      "kanpokoak": "LARRAUN (U. Astiz - I. Garaño)",
+      "lehiaketa": "36 M PILOTALEKUA ESKUZ NKT - ESKUZ BINAKA 1. FINALERDIA"
+    },
+    {
+      "fecha": "2026/12/12",
       "hora": "- !Horario provisional",
       "zkia": "-",
       "fronton": "-",
@@ -164,15 +173,6 @@
       "etxekoa": "LARRAUN (M. Eguzkiza - M. Galartza)",
       "kanpokoak": "Descanso",
       "lehiaketa": "TRINKETE NKT - EMAKUMEZKO PALETA GOMA TRINKETE 1. LIGAXKA"
-    },
-    {
-      "fecha": "2026/12/13",
-      "hora": "- !Horario provisional",
-      "zkia": "-",
-      "fronton": "-",
-      "etxekoa": "BETI ONAK (U. Elizalde - I. Mariezkurrena)",
-      "kanpokoak": "LARRAUN (U. Astiz - I. Garaño)",
-      "lehiaketa": "36 M PILOTALEKUA ESKUZ NKT - ESKUZ BINAKA 1. FINALERDIA"
     }
   ]
 }
