@@ -1,8 +1,26 @@
 {
-  "fecha_generacion": "2026-12-05T16:39:25.498Z",
+  "fecha_generacion": "2026-12-06T16:40:07.585Z",
   "semana_numero": 50,
   "total_partidos": 19,
   "partidos": [
+    {
+      "fecha": "2026/12/11",
+      "hora": "17:30 !Horario provisional",
+      "zkia": "3",
+      "fronton": "Leitza - Amazabal",
+      "etxekoa": "LEITZA (E. Bengoetxea)",
+      "kanpokoak": "LARRAUN (D. Centeno)",
+      "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA HAUR 2. LIGAXKA"
+    },
+    {
+      "fecha": "2026/12/11",
+      "hora": "18:00 !Horario provisional",
+      "zkia": "3",
+      "fronton": "Irurtzun - Bi Aizpe 1",
+      "etxekoa": "IRURTZUN (E. Cobos)",
+      "kanpokoak": "LARRAUN (A. Apezetxea)",
+      "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA KIMU 2. LIGAXKA"
+    },
     {
       "fecha": "2026/12/11",
       "hora": "18:00 !Horario provisional",
@@ -95,6 +113,15 @@
     },
     {
       "fecha": "2026/12/12",
+      "hora": "16:30 !Horario provisional",
+      "zkia": "4",
+      "fronton": "Burlada - Askatasuna",
+      "etxekoa": "ZUGARRALDE (A. Merino)",
+      "kanpokoak": "LARRAUN (I. Sotil)",
+      "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA GAZTE 2. LIGAXKA"
+    },
+    {
+      "fecha": "2026/12/12",
       "hora": "17:30 !Horario provisional",
       "zkia": "2",
       "fronton": "Villava - Lorenzo Goikoa",
@@ -125,36 +152,9 @@
       "hora": "- !Horario provisional",
       "zkia": "-",
       "fronton": "-",
-      "etxekoa": "IRURTZUN (E. Cobos)",
-      "kanpokoak": "LARRAUN (A. Apezetxea)",
-      "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA KIMU 2. LIGAXKA"
-    },
-    {
-      "fecha": "2026/12/12",
-      "hora": "- !Horario provisional",
-      "zkia": "-",
-      "fronton": "-",
-      "etxekoa": "ZUGARRALDE (A. Merino)",
-      "kanpokoak": "LARRAUN (I. Sotil)",
-      "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA GAZTE 2. LIGAXKA"
-    },
-    {
-      "fecha": "2026/12/12",
-      "hora": "- !Horario provisional",
-      "zkia": "-",
-      "fronton": "-",
       "etxekoa": "ARAXES (A. Erraissi)",
       "kanpokoak": "LARRAUN (A. Balenciaga)",
       "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA HAUR 3ª LIGAXKA"
-    },
-    {
-      "fecha": "2026/12/12",
-      "hora": "- !Horario provisional",
-      "zkia": "-",
-      "fronton": "-",
-      "etxekoa": "LEITZA (E. Bengoetxea)",
-      "kanpokoak": "LARRAUN (D. Centeno)",
-      "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA HAUR 2. LIGAXKA"
     },
     {
       "fecha": "2026/12/12",
