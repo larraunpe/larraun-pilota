@@ -1,12 +1,4 @@
 [ 
-  {
-    "fecha": "2026/12/08",
-    "hora": "09:30",
-    "zkia": "1",
-    "fronton": "Elizondo",
-    "etxekoa": "HERNANI (Makazaga -Aranburu)",
-    "kanpokoak": "TOLOSA – LARRAUN (Landa – Oreja)",
-    "lehiaketa": "BAZTANGO TXAPELKETA. GAZTEAK FINALERDIAK",
-    "ofiziala": "false"
-  }
+  {     "fecha": "2026/12/08",     "hora": "09:30",     "zkia": "1",     "fronton": "Elizondo",     "etxekoa": "HERNANI (Makazaga -Aranburu)",     "kanpokoak": "TOLOSA – LARRAUN (Landa – Oreja)",     "lehiaketa": "BAZTANGO TXAPELKETA. GAZTEAK FINALERDIAK",     "ofiziala": "false"   },
+  {     "fecha": "2026/12/13",     "hora": "09:30",     "zkia": "5",     "fronton": "Elizondo",     "etxekoa": "LEITZA (Bidart – Alkorta)",     "kanpokoak": "TOLOSA – LARRAUN (Landa – Oreja)",     "lehiaketa": "BAZTANGO TXAPELKETA. GAZTEAK FINALA",     "ofiziala": "false"   }
 ]
