@@ -23,6 +23,17 @@
   },
   {
     "fecha": "2026/12/11",
+    "hora": "17:30",
+    "zkia": "7",
+    "fronton": "Alsasua - Burunda",
+    "etxekoa": "PILOTAJAUKU (E. Lopez)",
+    "kanpokoak": "LARRAUN (L. Soria)",
+    "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA SEIN 3. LIGAXKA",
+    "larraunParteHartzen": true,
+    "kokalekua": "Beste nonbait"
+  },
+  {
+    "fecha": "2026/12/11",
     "hora": "17:45",
     "zkia": "2",
     "fronton": "Betelu - Escuelas",
@@ -117,17 +128,6 @@
     "etxekoa": "LEITZA (E. Bengoetxea)",
     "kanpokoak": "LARRAUN (D. Centeno)",
     "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA HAUR 2. LIGAXKA",
-    "larraunParteHartzen": true,
-    "kokalekua": "Beste nonbait"
-  },
-  {
-    "fecha": "2026/12/12",
-    "hora": "10:15",
-    "zkia": "2",
-    "fronton": "Alsasua - Burunda",
-    "etxekoa": "PILOTAJAUKU (E. Lopez)",
-    "kanpokoak": "LARRAUN (L. Soria)",
-    "lehiaketa": "MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA SEIN 3. LIGAXKA",
     "larraunParteHartzen": true,
     "kokalekua": "Beste nonbait"
   },
