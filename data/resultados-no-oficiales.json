@@ -1,14 +1,4 @@
 [
-  {
-    "fecha": "2026-12-08",
-    "fronton": "Elizondo",
-    "etxekoa": "HERNANI (Makazaga -Aranburu)",
-    "kanpokoak": "TOLOSA – LARRAUN (Landa – Oreja)",
-    "tanteoa": "6-18",
-    "sets": [],
-    "modalidad": "BAZTANGO TXAPELKETA. GAZTEAK FINALERDIAK",
-    "emaitza": "irabazita",
-    "ofiziala": "false",
-    "url": ""
-  }
+  {     "fecha": "2026-12-08",     "fronton": "Elizondo",     "etxekoa": "HERNANI (Makazaga -Aranburu)",     "kanpokoak": "TOLOSA – LARRAUN (Landa – Oreja)",     "tanteoa": "6-18",     "sets": [],     "modalidad": "BAZTANGO TXAPELKETA. GAZTEAK FINALERDIAK",     "emaitza": "irabazita",     "ofiziala": "false",     "url": ""   },
+  {     "fecha": "2026-12-13",     "fronton": "Elizondo",     "etxekoa": "LEITZA (Bidart – Alkorta)",     "kanpokoak": "TOLOSA – LARRAUN (Landa – Oreja)",     "tanteoa": "16-22",     "sets": [],     "modalidad": "BAZTANGO TXAPELKETA. GAZTEAK FINALA",     "emaitza": "irabazita",     "ofiziala": "false",     "url": ""   }
 ]
