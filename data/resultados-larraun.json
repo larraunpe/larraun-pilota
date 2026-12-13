@@ -428,6 +428,20 @@
     "ofiziala": true
   },
   {
+    "fecha": "2026-12-12",
+    "fronton": "Alsasua - Burunda",
+    "etxekoa": "PILOTAJAUKU (E. Lopez) LOPEZ DE SABANDO VIDAL, E.",
+    "kanpokoak": "LARRAUN (L. Soria) SORIA IRIARTE, L.",
+    "tanteoa": "2-1",
+    "sets": [
+      "(5-9) (9-6) (3-2)"
+    ],
+    "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA SEIN 3. LIGAXKA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3328&idFaseEliminatoria=21135&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
     "fecha": "2026-11-07",
     "fronton": "Lekunberri - Jaian Jai",
     "etxekoa": "LARRAUN (L. Ojuel) OJUEL ASTIBIA, L.",
@@ -477,6 +491,20 @@
     "tanteoa": "1-2",
     "sets": [
       "(9-8) (4-9) (1-3)"
+    ],
+    "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA SEIN 3. LIGAXKA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3328&idFaseEliminatoria=21135&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
+    "fecha": "2026-12-12",
+    "fronton": "Arbizu - Arbizu",
+    "etxekoa": "ALDABIDE (I. Zabalza) ZABALZA LLANO, I.",
+    "kanpokoak": "LARRAUN (L. Ojuel) OJUEL ASTIBIA, L.",
+    "tanteoa": "2-0",
+    "sets": [
+      "(9-4) (9-2)"
     ],
     "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA SEIN 3. LIGAXKA",
     "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3328&idFaseEliminatoria=21135&temp=2026",
@@ -741,6 +769,18 @@
     "etxekoa": "LARRAUN (A. Ruiz) RUIZ MARTIN, A.",
     "kanpokoak": "LEITZA (L. Sanz) SANZ GALARRAGA, L.",
     "tanteoa": "3-18",
+    "sets": [],
+    "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA KIMU 3. LIGAXKA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3332&idFaseEliminatoria=21139&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
+    "fecha": "2026-12-12",
+    "fronton": "Arbizu - Arbizu",
+    "etxekoa": "ALDABIDE (E. Leiza) LEIZA RUIZ DE ALEGRIA, E.",
+    "kanpokoak": "LARRAUN (A. Ruiz) RUIZ MARTIN, A.",
+    "tanteoa": "18-4",
     "sets": [],
     "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA KIMU 3. LIGAXKA",
     "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3332&idFaseEliminatoria=21139&temp=2026",
@@ -1144,6 +1184,18 @@
     "ofiziala": true
   },
   {
+    "fecha": "2026-12-12",
+    "fronton": "Burlada - Askatasuna",
+    "etxekoa": "ZUGARRALDE (A. Merino) MERINO AYESA, A.",
+    "kanpokoak": "LARRAUN (I. Sotil)",
+    "tanteoa": "18-0",
+    "sets": [],
+    "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA GAZTE 2. LIGAXKA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3342&idFaseEliminatoria=21149&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
     "fecha": "2026-11-10",
     "fronton": "Pamplona - Mendillorri-Trinkete",
     "etxekoa": "ZUGARRALDE (J. Gastesi - T. Ibiriku) GASTESI PALOMERO , J. GASTESI PALOMERO, M.",
@@ -1340,6 +1392,18 @@
     "modalidad": "NAFARROAKO KLUBEN TXAPELKETA 36 M PILOTALEKUA ESKUZ NKT - ESKUZ BINAKA 1. FINAL LAURDENAK",
     "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3364&idFaseEliminatoria=21223&temp=2026",
     "emaitza": "irabazita",
+    "ofiziala": true
+  },
+  {
+    "fecha": "2026-12-12",
+    "fronton": "Villava - Lorenzo Goikoa",
+    "etxekoa": "BETI ONAK (U. Elizalde - I. Mariezkurrena) ELIZALDE BEREAU, U. MARIEZKURRENA ZELAIA, I.",
+    "kanpokoak": "LARRAUN (U. Astiz - I. Garaño) ASTIZ OLASKOAGA, U. GARAÑO GASTESI, I.",
+    "tanteoa": "22-21",
+    "sets": [],
+    "modalidad": "NAFARROAKO KLUBEN TXAPELKETA 36 M PILOTALEKUA ESKUZ NKT - ESKUZ BINAKA 1. FINALERDIA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3364&idFaseEliminatoria=21224&temp=2026",
+    "emaitza": "galduta",
     "ofiziala": true
   },
   {
