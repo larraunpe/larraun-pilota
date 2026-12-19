@@ -1136,6 +1136,18 @@
     "ofiziala": true
   },
   {
+    "fecha": "2026-12-19",
+    "fronton": "Pamplona - Frontón Labrit",
+    "etxekoa": "LARRAUN (M. Laso) LASO ETXARRI, M.",
+    "kanpokoak": "LEITZA (A. Ugartemendia) UGARTEMENDIA MENDIZABAL, A.",
+    "tanteoa": "15-18",
+    "sets": [],
+    "modalidad": "NKJ - 36 M ESKUZ MANO INDIVIDUAL FASE UNICA NKJ - ESKUZ BANAKA GAZTE 1. FINALA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3341&idFaseEliminatoria=21299&temp=2026",
+    "emaitza": "galduta",
+    "ofiziala": true
+  },
+  {
     "fecha": "2026-11-07",
     "fronton": "Lekunberri - Jaian Jai",
     "etxekoa": "LARRAUN (I. Sotil) SOTIL MIKEO, I.",
@@ -1208,6 +1220,20 @@
     ],
     "modalidad": "NAFARROAKO KLUBEN TXAPELKETA TRINKETE NKT - ESKUZ BINAKA TRINKETE 2. LIGAXKA",
     "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3347&idFaseEliminatoria=21154&temp=2026",
+    "emaitza": "irabazita",
+    "ofiziala": true
+  },
+  {
+    "fecha": "2026-12-19",
+    "fronton": "Pamplona - Mendillorri-Trinkete",
+    "etxekoa": "LARRAUN (E. Ijurko - I. Ijurko) IJURKO BAKAIKUA, I. IJURKO BAKAIKUA, E.",
+    "kanpokoak": "ZUGARRALDE (J. Gastesi - T. Ibiriku) IBIRIKU ALDUAN, T. GASTESI PALOMERO, M.",
+    "tanteoa": "2-0",
+    "sets": [
+      "(15-3) (15-11)"
+    ],
+    "modalidad": "NAFARROAKO KLUBEN TXAPELKETA TRINKETE NKT - ESKUZ BINAKA TRINKETE 2. FINALA",
+    "url": "https://www.fnpelota.com/pub/modalidadComp.asp?idioma=eu&idCompeticion=3347&idFaseEliminatoria=21251&temp=2026",
     "emaitza": "irabazita",
     "ofiziala": true
   },
